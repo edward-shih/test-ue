@@ -1,5 +1,5 @@
 mountpoints:
   /:
-    url: "https://author-p136309-e1614647.adobeaemcloud.com/bin/franklin.delivery/test-ue/main"
+    url: "https://author-p136309-e1614647.adobeaemcloud.com/bin/franklin.delivery/edward-shih/test-ue/main"
     type: "markup"
     suffix: ".html"
